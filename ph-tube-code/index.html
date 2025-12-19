@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PH-tube</title>
+    <!-- Daisy cdn -->
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+<script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+<style>
+    .active {
+        background-color: red;
+        color: white;
+    }
+</style>
+</head>
+<body class="w-11/12 mx-auto">
+    <header>
+        <nav class="flex justify-between py-8 border-b-2 border-b-gray-300">
+            <div class="w-[150px]"><img src="Logo.png" alt=""></div>
+            <!-- search -->
+             <label class="input">
+  <svg class="h-[1em] opacity-50" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+    <g
+      stroke-linejoin="round"
+      stroke-linecap="round"
+      stroke-width="2.5"
+      fill="none"
+      stroke="currentColor"
+    >
+      <circle cx="11" cy="11" r="8"></circle>
+      <path d="m21 21-4.3-4.3"></path>
+    </g>
+  </svg>
+  <input id="search_input" type="search" required placeholder="Search" />
+  </label>
+  
+    <div><button class="btn bg-red-500 text-white">Sort by view</button></div>
+        </nav>
+        <nav id="cetagory-container" class="flex justify-center gap-5 py-8">
+            <button id="btn-all" onclick="loadVideos()" class="btn btn-sm">All</button>
+        </nav>
+    </header>
+    <section id="loader" class="text-center py-10 hidden">
+      <span class="loading loading-spinner loading-xl"></span>
+    </section>
+    <!-- cards -->
+    <section class="grid grid-cols-4 gap-5" id="video-container">
+      
+    </section>
+<dialog id="videoDetails" class="modal">
+  <div class="modal-box">
+    <div id="details_container"></div>
+    <div class="modal-action">
+      <form method="dialog">
+      <button class="btn">Close</button>
+      </form>
+    </div>
+  </div>
+</dialog>
+
+
+   <script src="index.js"></script>
+</body>
+</html>
